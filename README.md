@@ -1,0 +1,38 @@
+# Flyrank Frontend AI Engineering Internship
+
+Welcome to my internship repository for the **Flyrank Frontend AI Engineering** track.
+
+## 📌 About
+
+This repository contains my assignments, learning progress, and projects completed during the Flyrank Frontend AI Engineering Internship.
+
+The goal of this internship is to strengthen my frontend development skills while learning to use AI-assisted development tools and industry best practices.
+
+## 🛠️ Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- React.js
+- Node.js
+- Git
+- GitHub
+- VS Code
+- Claude Code
+
+## 🎯 Learning Goals
+
+- Build modern frontend applications.
+- Learn AI-assisted software development.
+- Write clean and maintainable code.
+- Follow Git and GitHub best practices.
+- Use Conventional Commits.
+- Improve React development skills.
+
+## 📂 Repository Structure
+
+This repository will be updated weekly with internship assignments and related resources.
+
+## 👩‍💻 Author
+
+**Laiba Arshad**

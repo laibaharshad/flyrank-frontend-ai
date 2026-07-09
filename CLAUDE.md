@@ -1,0 +1,34 @@
+# CLAUDE.md
+
+## Project Overview
+
+This repository contains my work for the Flyrank Frontend AI Engineering Internship.
+
+## Technology Stack
+
+- HTML
+- CSS
+- JavaScript (ES6+)
+- React
+- Node.js
+- Git
+- GitHub
+
+## Coding Guidelines
+
+- Write clean and readable code.
+- Prefer reusable React components.
+- Use meaningful variable and function names.
+- Follow modern JavaScript best practices.
+- Keep functions simple and modular.
+- Add comments only when necessary.
+
+## AI Assistant Instructions
+
+When helping with this project:
+
+- Explain code before writing complex solutions.
+- Suggest best practices when possible.
+- Keep responses beginner-friendly.
+- Help debug errors with clear explanations.
+- Follow Conventional Commits for Git.
