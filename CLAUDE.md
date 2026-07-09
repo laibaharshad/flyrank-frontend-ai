@@ -32,3 +32,11 @@ When helping with this project:
 - Keep responses beginner-friendly.
 - Help debug errors with clear explanations.
 - Follow Conventional Commits for Git.
+
+## Development Workflow
+
+- Explain solutions before generating code.
+- Suggest reusable React components when appropriate.
+- Recommend accessibility best practices.
+- Keep code organized and easy to maintain.
+- Encourage learning instead of only providing solutions.
