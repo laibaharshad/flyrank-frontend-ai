@@ -31,7 +31,15 @@ The goal of this internship is to strengthen my frontend development skills whil
 
 ## 📂 Repository Structure
 
-This repository will be updated weekly with internship assignments and related resources.
+```text
+flyrank-frontend-ai/
+├── README.md
+├── CLAUDE.md
+├── LICENSE
+└── .gitignore
+```
+
+This repository will continue to grow as I complete weekly internship assignments and projects.
 
 ## 📅 Internship Progress
 
