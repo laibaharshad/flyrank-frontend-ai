@@ -8,17 +8,21 @@ This repository contains my assignments, learning progress, and projects complet
 
 The goal of this internship is to strengthen my frontend development skills while learning to use AI-assisted development tools and industry best practices.
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies
 
 - HTML5
 - CSS3
 - JavaScript (ES6+)
-- React.js
+- React
 - Node.js
+
+## 🔧 Development Tools
+
 - Git
 - GitHub
 - VS Code
-- Claude Code
+- Cursor
+- Claude Code (configured)
 
 ## 🎯 Learning Goals
 
