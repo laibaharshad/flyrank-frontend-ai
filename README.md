@@ -33,6 +33,13 @@ The goal of this internship is to strengthen my frontend development skills whil
 
 This repository will be updated weekly with internship assignments and related resources.
 
+## 📅 Internship Progress
+
+### Week 1
+- Environment setup
+- Git & GitHub repository initialization
+- AI toolchain configuration
+
 ## 👩‍💻 Author
 
 **Laiba Arshad**
