@@ -1,57 +1,16 @@
-# Flyrank Frontend AI Engineering Internship
+# React + Vite
 
-Welcome to my internship repository for the **Flyrank Frontend AI Engineering** track.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## 📌 About
+Currently, two official plugins are available:
 
-This repository contains my assignments, learning progress, and projects completed during the Flyrank Frontend AI Engineering Internship.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-The goal of this internship is to strengthen my frontend development skills while learning to use AI-assisted development tools and industry best practices.
+## React Compiler
 
-## 🛠️ Technologies
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- React
-- Node.js
+## Expanding the ESLint configuration
 
-## 🔧 Development Tools
-
-- Git
-- GitHub
-- VS Code
-- Cursor
-- Claude Code (configured)
-
-## 🎯 Learning Goals
-
-- Build modern frontend applications.
-- Learn AI-assisted software development.
-- Write clean and maintainable code.
-- Follow Git and GitHub best practices.
-- Use Conventional Commits.
-- Improve React development skills.
-
-## 📂 Repository Structure
-
-```text
-flyrank-frontend-ai/
-├── README.md
-├── CLAUDE.md
-├── LICENSE
-└── .gitignore
-```
-
-This repository will continue to grow as I complete weekly internship assignments and projects.
-
-## 📅 Internship Progress
-
-### Week 1
-- Environment setup
-- Git & GitHub repository initialization
-- AI toolchain configuration
-
-## 👩‍💻 Author
-
-**Laiba Arshad**
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
